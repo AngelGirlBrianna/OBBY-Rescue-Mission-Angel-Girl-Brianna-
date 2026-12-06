@@ -1,0 +1,141 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+"ï»¿config_version"=5
+
+[agb_action_sfx]
+
+enabled=true
+volume_db=-8.0
+
+[agb_boss]
+
+visual_height=2.7
+auto_calibrate=true
+manual_scale=1.5976
+seat_x=0.0
+seat_y=0.1499999999999999
+seat_z=0.20000000000000015
+seat_yaw=0.0
+
+[agb_boss_sfx]
+
+enabled=true
+volume_db=-3.0
+attack_voice_enabled=true
+attack_voice_db=-3.0
+mystivar_voice_enabled=true
+mystivar_voice_db=-3.0
+debug_audio=true
+mystivar_blast_voice="res://assets/agb_boss/attack_voices/Mystivar_Dark_Magic_Blast.ogg"
+mystivar_beam_voice="res://assets/agb_boss/attack_voices/Mystivar_Shadow_Beam.ogg"
+mystivar_wave_voice="res://assets/agb_boss/attack_voices/Mystivar_Dark_Shockwave.ogg"
+
+[agb_credits]
+
+speed=1.0
+
+[agb_mobile]
+
+desktop_preview=false
+landscape_gameplay=true
+opacity=0.8
+look_sensitivity=3.0
+
+[agb_soundtrack]
+
+music_db=-10.0
+rescue_db=-7.0
+rescue_seconds=10.0
+
+[agb_story]
+
+voice_db=-3.0
+subtitles=true
+intro_enabled=true
+
+[application]
+
+config/name="Angel Girl Brianna Obby"
+run/main_scene="res://scenes/AGB_Title_Menu.tscn"
+config/features=PackedStringArray("4.7")
+config/icon="res://assets/agb_branding/AGB_Official_Game_Icon.png"
+
+[autoload]
+
+GameManager="*res://scripts/game_manager.gd"
+AGBSoundtrack="*uid://dh145l03hdm3s"
+AGBStoryVoice="*uid://bp611nq4xicii"
+AGBMobileControls="*uid://dyif8vq8c7k4w"
+AGBDesktopMenu="*uid://ccfarbk6qcnbn"
+AGBCredits="*res://addons/agb_obby_builder/runtime/victory_credits.gd"
+
+[dotnet]
+
+project/assembly_name="Angel Girl Brianna Obby"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/PlantGenerator/plugin.cfg", "res://addons/agb_obby_builder/plugin.cfg", "res://addons/cosmo_tree_gen/plugin.cfg")
+
+[rendering]
+
+textures/vram_compression/import_etc2_astc=true
+
+[shader_globals]
+
+lf_wind={
+"type": "vec4",
+"value": Vector4(1, 0, 0.3, 0.2)
+}
+lf_weather={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+lf_wind_phase={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+lf_water_wave={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+lf_water_dir={
+"type": "vec4",
+"value": Vector4(0, 0, 1, 0)
+}
+lf_player_pos={
+"type": "vec3",
+"value": Vector3(0, 0, 0)
+}
+lf_player_vel={
+"type": "vec3",
+"value": Vector3(0, 0, 0)
+}
+lf_fx_time={
+"type": "float",
+"value": 0.0
+}
+lf_player_trail_0={
+"type": "vec4",
+"value": Vector4(0, 0, 0, -1000)
+}
+lf_player_trail_1={
+"type": "vec4",
+"value": Vector4(0, 0, 0, -1000)
+}
+lf_player_trail_2={
+"type": "vec4",
+"value": Vector4(0, 0, 0, -1000)
+}
+lf_player_trail_3={
+"type": "vec4",
+"value": Vector4(0, 0, 0, -1000)
+}
